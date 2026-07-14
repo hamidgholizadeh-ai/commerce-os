@@ -17,10 +17,12 @@ class ProductHunter(BaseAgent):
 
         analyzed = self.analyzer.analyze(products)
 
-        print("=== Product Opportunities ===")
+        print("=== Global Product Opportunities ===")
 
         for item in analyzed:
             print(f"\n📦 {item['product']}")
-            print(f"🏷 Category: {item['category']}")
-            print(f"⭐ Score: {item['score']}/100")
-            print(f"📊 Market: {item['market']}")
+            print(f"🌍 Category: {item['category']}")
+            print(f"🔥 Trend Score: {item['trend_score']}/100")
+            print(f"🌐 Global Market Score: {item['global_market_score']}/100")
+            print(f"⚔ Competition: {item['competition']}")
+            print(f"✅ Recommendation: {item['recommendation']}")
